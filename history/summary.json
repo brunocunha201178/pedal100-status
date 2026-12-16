@@ -4,12 +4,12 @@
     "url": "https://automacao.pedal100fronteiras.com.br/healthz/readiness",
     "icon": "https://icons.duckduckgo.com/ip3/automacao.pedal100fronteiras.com.br.ico",
     "slug": "n8n-automacoes-pedal-100",
-    "status": "up",
-    "uptime": "97.79%",
-    "uptimeDay": "69.71%",
-    "uptimeWeek": "93.63%",
-    "uptimeMonth": "98.53%",
-    "uptimeYear": "97.79%",
+    "status": "down",
+    "uptime": "97.80%",
+    "uptimeDay": "69.37%",
+    "uptimeWeek": "93.58%",
+    "uptimeMonth": "98.52%",
+    "uptimeYear": "97.80%",
     "time": 801,
     "timeDay": 618,
     "timeWeek": 698,
@@ -29,7 +29,7 @@
       "2026-10-23": 168,
       "2026-11-10": 450,
       "2026-12-15": 206,
-      "2026-12-16": 436
+      "2026-12-16": 441
     }
   },
   {
@@ -37,7 +37,7 @@
     "url": "http://187.127.50.68:8080",
     "icon": "https://icons.duckduckgo.com/ip3/187.127.50.68.ico",
     "slug": "evolution-api-whats-app",
-    "status": "up",
+    "status": "down",
     "uptime": "97.84%",
     "uptimeDay": "70.05%",
     "uptimeWeek": "93.72%",
