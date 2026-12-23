@@ -1,7 +1,7 @@
 url: https://automacao.pedal100fronteiras.com.br/healthz/readiness
 status: up
 code: 200
-responseTime: 950
-lastUpdated: 2026-12-22T15:14:26.520Z
+responseTime: 608
+lastUpdated: 2026-12-23T03:12:00.257Z
 startTime: 2026-09-10T03:29:44.877Z
 generator: Upptime <https://github.com/upptime/upptime>
