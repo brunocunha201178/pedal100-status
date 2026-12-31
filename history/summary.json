@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/automacao.pedal100fronteiras.com.br.ico",
     "slug": "n8n-automacoes-pedal-100",
     "status": "down",
-    "uptime": "95.71%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "93.56%",
-    "uptimeMonth": "89.83%",
-    "uptimeYear": "95.71%",
+    "uptime": "95.67%",
+    "uptimeDay": "94.82%",
+    "uptimeWeek": "92.87%",
+    "uptimeMonth": "89.67%",
+    "uptimeYear": "95.67%",
     "time": 800,
     "timeDay": 0,
     "timeWeek": 849,
-    "timeMonth": 759,
+    "timeMonth": 757,
     "timeYear": 800,
     "dailyMinutesDown": {
       "2026-09-11": 224,
@@ -38,7 +38,7 @@
       "2026-12-22": 460,
       "2026-12-28": 601,
       "2026-12-29": 43,
-      "2026-12-31": 5
+      "2026-12-31": 75
     }
   },
   {
@@ -47,15 +47,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/187.127.50.68.ico",
     "slug": "evolution-api-whats-app",
     "status": "down",
-    "uptime": "95.76%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "93.70%",
-    "uptimeMonth": "89.89%",
-    "uptimeYear": "95.76%",
+    "uptime": "95.72%",
+    "uptimeDay": "95.16%",
+    "uptimeWeek": "93.01%",
+    "uptimeMonth": "89.73%",
+    "uptimeYear": "95.72%",
     "time": 556,
     "timeDay": 0,
     "timeWeek": 580,
-    "timeMonth": 626,
+    "timeMonth": 627,
     "timeYear": 556,
     "dailyMinutesDown": {
       "2026-09-11": 219,
@@ -80,7 +80,7 @@
       "2026-12-22": 456,
       "2026-12-28": 591,
       "2026-12-29": 43,
-      "2026-12-31": 0
+      "2026-12-31": 70
     }
   }
 ]
